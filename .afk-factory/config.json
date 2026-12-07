@@ -1,0 +1,11 @@
+{
+  "setup": [],
+  "checks": [
+    {
+      "name": "git-diff-check",
+      "run": "git diff --check HEAD"
+    }
+  ],
+  "prTemplate": null,
+  "protectedPaths": []
+}
