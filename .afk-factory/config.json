@@ -3,7 +3,7 @@
   "checks": [
     {
       "name": "git-diff-check",
-      "run": "git diff --check HEAD"
+      "run": "git diff --check origin/main...HEAD"
     }
   ],
   "prTemplate": null,
